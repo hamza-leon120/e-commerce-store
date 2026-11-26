@@ -21,10 +21,10 @@
 ![Products Preview](/src/img/Screenshot%202026-11-26%20234223.png)
 
 ### 🔍 Product Details
-![Product Preview](src/img/Screenshot 2026-11-26 234308.png)
+![Product Preview](/src/img/Screenshot%202026-11-26%20234308.png)
 
 ### 🛒 Cart
-![Cart Preview](src/img/Screenshot 2026-11-26 234340.png)
+![Cart Preview](/src/img/Screenshot%202026-11-26%20234340.png)
 
 ---
 
