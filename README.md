@@ -18,13 +18,13 @@
 ## 📸 Preview
 
 ### 📦 Products
-![Products Preview](./products-screenshot.png)
+![Products Preview](src/img/Screenshot 2026-11-26 234223.png)
 
 ### 🔍 Product Details
-![Product Preview](./product-screenshot.png)
+![Product Preview](src/img/Screenshot 2026-11-26 234308.png)
 
 ### 🛒 Cart
-![Cart Preview](./cart-screenshot.png)
+![Cart Preview](src/img/Screenshot 2026-11-26 234340.png)
 
 ---
 
