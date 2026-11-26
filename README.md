@@ -18,7 +18,7 @@
 ## 📸 Preview
 
 ### 📦 Products
-![Products Preview](src/img/Screenshot 2026-11-26 234223.png)
+![Products Preview](/src/img/Screenshot%202026-11-26%20234223.png)
 
 ### 🔍 Product Details
 ![Product Preview](src/img/Screenshot 2026-11-26 234308.png)
